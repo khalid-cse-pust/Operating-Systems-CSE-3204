@@ -1,0 +1,2 @@
+str=""
+echo -z "$str"

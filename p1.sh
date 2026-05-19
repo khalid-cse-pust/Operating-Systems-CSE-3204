@@ -1,0 +1,6 @@
+echo "name of the script: $0"
+echo "First argument: $1"
+echo "Number of arguments: $#"
+echo "All arguments: $@"
+echo "Exit code of last command: $?"
+echo "PID of the script: $$"
